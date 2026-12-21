@@ -20,10 +20,11 @@ title: Home
     <ul class="news-list">
       {% for post in site.posts limit:3 %}
       <li class="card">
-        {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
+        <img src="{{ post.image | default: '/assets/img/people/placeholder-seaweeds.jpg' | relative_url }}" alt="" loading="lazy">
         <div class="body">
           <p class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
           <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p class="excerpt">{{ post.content | markdownify | strip_html | truncatewords: 22 }}</p>
         </div>
       </li>
       {% endfor %}
