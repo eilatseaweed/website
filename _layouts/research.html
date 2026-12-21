@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="wrap narrow research-detail">
+  <p class="back"><a href="{{ '/projects/' | relative_url }}">← All research</a></p>
+  <h1 class="page-title">{{ page.title }}</h1>
+  {% assign img = page.detail_image | default: page.image %}
+  {% if img %}<img class="detail-img" src="{{ img | relative_url }}" alt="{{ page.detail_image_alt | default: '' }}">{% endif %}
+  {% assign src_new = 'src="' | append: site.baseurl | append: '/' %}{% assign href_new = 'href="' | append: site.baseurl | append: '/' %}{% assign body = content | replace: 'src="/', src_new | replace: 'href="/', href_new %}<div class="prose">{{ body }}</div>
+</article>

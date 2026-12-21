@@ -1,0 +1,19 @@
+---
+title: Contact
+permalink: /contact/
+---
+{% assign s = site.data.site %}
+<div class="contact-grid">
+  <div>
+    <h2>Eitan's lab</h2>
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:{{ s.phone | remove: '-' }}">{{ s.phone }}</a></dd>
+      <dt>Cell</dt><dd><a href="tel:{{ s.cell | remove: '-' }}">{{ s.cell }}</a></dd>
+      <dt>Fax</dt><dd>{{ s.fax }}</dd>
+      <dt>E-mail</dt><dd><a href="mailto:{{ s.email }}">{{ s.email }}</a></dd>
+      <dt>Mail</dt><dd>{{ s.address }}</dd>
+    </dl>
+    <p>National Center for Mariculture, Israel Oceanographic and Limnological Research, North Beach, Eilat.</p>
+  </div>
+  <img src="{{ '/assets/img/site/logo-mountains.jpg' | relative_url }}" alt="Eilat Seaweed Lab logo" style="border-radius:10px">
+</div>

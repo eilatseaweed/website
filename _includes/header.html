@@ -1,0 +1,21 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/site/lab-logo.png' | relative_url }}" alt="" width="56" height="56">
+      <span>Eilat Seaweed Lab</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        {% assign nav = "Home|/,People|/people/,Lab news|/news-and-pictures/,Publications|/publications-and-pictures/,Research|/projects/,Seaweed app|/seaweed-app/,Contact|/contact/" | split: "," %}
+        {% for item in nav %}{% assign p = item | split: "|" %}
+        <li><a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <a class="partner" href="https://www.ocean.org.il/" aria-label="Israel Oceanographic and Limnological Research – National Center for Mariculture">
+      <img src="{{ '/assets/img/site/iolr-ncm-header.png' | relative_url }}" alt="" height="40">
+    </a>
+  </div>
+</header>

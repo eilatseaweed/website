@@ -1,0 +1,24 @@
+---
+title: Our research
+permalink: /projects/
+---
+<p class="lead">Our research interests – select a project for details.</p>
+{% assign projects = site.research | sort: "order" %}
+<ul class="grid" role="list" style="list-style:none;padding:0">
+  {% for r in projects %}
+  <li class="card">
+    {% if r.image %}<img src="{{ r.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="body"><h3><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3><p>{{ r.summary }}</p></div>
+  </li>
+  {% endfor %}
+  <li class="card">
+    <img src="{{ '/assets/img/research/your-project.jpg' | relative_url }}" alt="" loading="lazy">
+    <div class="body"><h3><a href="{{ '/contact/' | relative_url }}">Your project!</a></h3><p>Have an interesting idea regarding seaweed or their usage? Contact us to set up a meeting.</p></div>
+  </li>
+</ul>
+<h2>Funding agencies</h2>
+<ul class="funders">
+  {% for f in site.data.funders %}
+  <li>{% if f.url %}<a href="{{ f.url }}">{% endif %}<img src="{{ f.logo | relative_url }}" alt="{{ f.name }}" loading="lazy">{% if f.url %}</a>{% endif %}</li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,34 @@
+---
+title: Publications and pictures
+permalink: /publications-and-pictures/
+---
+<h2>Publications</h2>
+<p>For a complete list of Eitan's publications please see <a href="{{ site.data.site.scholar }}">Google Scholar</a> or <a href="{{ site.data.site.researchgate }}">ResearchGate</a>.</p>
+{% assign byyear = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% for y in byyear %}
+<h3 class="pub-year">{{ y.name }}</h3>
+<ul class="pubs">
+  {% for p in y.items %}
+  <li>
+    {{ p.authors }}. <span class="title">{{ p.title }}</span>. <span class="journal">{{ p.journal }}</span>{% if p.details %} {{ p.details }}{% endif %}.
+    {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% elsif p.url %}<a href="{{ p.url }}">Link</a>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+{% for sec in site.data.media.sections %}
+<h2>{{ sec }}</h2>
+<ul class="media-list">
+  {% assign items = site.data.media.items | where: "section", sec %}
+  {% for it in items %}<li{% if it.lang == "he" %} lang="he"{% endif %}><a href="{{ it.url | relative_url }}">{{ it.title }}</a></li>{% endfor %}
+</ul>
+{% endfor %}
+
+<h2>Picture gallery</h2>
+<p>Picture credit: Eitan Salomon, Shay Refael</p>
+<div class="gallery">
+  {% for g in site.data.gallery %}
+  <figure><a href="{{ g.image | relative_url }}"><img src="{{ g.image | relative_url }}" alt="{{ g.caption }}" loading="lazy"></a><figcaption>{{ g.caption }}</figcaption></figure>
+  {% endfor %}
+</div>

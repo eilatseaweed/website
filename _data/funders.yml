@@ -1,0 +1,27 @@
+# Funding agencies shown at the bottom of the Research page.
+- name: Israel Ministry of Agriculture
+  logo: /assets/img/funders/ministry-of-agriculture.png
+  url: https://www.gov.il/he/departments/ministry_of_agriculture_and_rural_development/govil-landing-page
+- name: Israel Innovation Authority
+  logo: /assets/img/funders/innovation-authority.png
+  url: https://innovationisrael.org.il/
+- name: Kafrit Group
+  logo: /assets/img/funders/kafrit.png
+  url: https://kafrit.com/he/
+- name: ICA in Israel
+  logo: /assets/img/funders/ica-israel.png
+  url: https://www.ica-il.org/
+- name: Israel Ministry of Innovation, Science and Technology
+  logo: /assets/img/funders/ministry-of-science.png
+  url: https://www.gov.il/he/departments/ministry_of_science_and_technology/govil-landing-page
+- name: The Good Food Institute Israel
+  logo: /assets/img/funders/gfi.png
+  url: https://gfi.org.il/
+- name: Gaash Group
+  logo: /assets/img/funders/gaash.png
+  url: https://www.gaash.org.il/
+- name: Israel Ministry of Energy
+  logo: /assets/img/funders/ministry-of-energy.png
+  url: https://www.gov.il/he/departments/ministry_of_energy/govil-landing-page
+- name: BARD – US-Israel Binational Agricultural Research and Development Fund
+  logo: /assets/img/funders/bard.png

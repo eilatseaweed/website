@@ -1,0 +1,25 @@
+title: "Eitan Salomon's Eilat Seaweed Lab"
+description: "Algae physiology and biotechnology research at the National Center for Mariculture, Eilat, Israel."
+lang: en
+# When the domain is connected, set url to https://www.salomonseaweedlab.com
+url: ""
+baseurl: "/website"
+markdown: kramdown
+permalink: /post/:title/
+timezone: Asia/Jerusalem
+collections:
+  research:
+    output: true
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: research }
+    values: { layout: research }
+  - scope: { path: "" }
+    values: { layout: page }
+exclude:
+  - README.md
+  - docs/
+  - Gemfile
+  - Gemfile.lock
+  - .pages.yml

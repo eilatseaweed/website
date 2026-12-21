@@ -1,0 +1,62 @@
+---
+title: Seaweed of the Bay – citizen science app
+permalink: /seaweed-app/
+summary: Join our citizen-science app, photograph seaweeds on the shores of Eilat, and see what the community has found.
+---
+{% assign a = site.data.app %}
+<p class="lead">Anyone can help us map the seaweeds of the Gulf of Eilat. Photograph a seaweed on the beach or while snorkelling, the app records where and when, and our lab identifies it. Here you can see what has been found so far.</p>
+
+<section class="app-join" aria-labelledby="join-h">
+  <div>
+    <h2 id="join-h">Join the app</h2>
+    <p>Open the app on your phone (Chrome on Android, Safari on iPhone) and add it to your home screen. No sign-up is needed, just a nickname.</p>
+    <p><a class="btn-primary" href="{{ a.app_url }}">Open the app</a></p>
+    <div lang="he" class="he-block">
+      <h3>הצטרפו ל{{ a.name_he }}</h3>
+      <p>צלמו אצות בחוף או בשנירקול באילת, והמעבדה שלנו תזהה אותן. פותחים את הקישור בטלפון (כרום באנדרואיד, ספארי באייפון) ומוסיפים למסך הבית. לא צריך הרשמה, רק כינוי.</p>
+      <p><a class="btn-primary" href="{{ a.app_url }}">לאפליקציה</a></p>
+    </div>
+  </div>
+  <figure class="qr">
+    <img src="{{ '/assets/img/app/app-qr.svg' | relative_url }}" alt="QR code linking to the app" width="200" height="200">
+    <figcaption>Scan to open the app</figcaption>
+  </figure>
+</section>
+
+<section aria-labelledby="stats-h">
+  <h2 id="stats-h">So far</h2>
+  <p id="app-status" class="app-status" role="status">Loading live data…</p>
+  <dl class="stat-tiles" id="stat-tiles" hidden>
+    <div><dt>Observations</dt><dd id="s-total">–</dd></div>
+    <div><dt>Verified by the lab</dt><dd id="s-verified">–</dd></div>
+    <div><dt>Species identified</dt><dd id="s-species">–</dd></div>
+    <div><dt>Sites</dt><dd id="s-sites">–</dd></div>
+    <div><dt>Participants</dt><dd id="s-people">–</dd></div>
+  </dl>
+  <div id="month-wrap" hidden>
+    <h3>Observations per month</h3>
+    <div class="bars" id="month-bars" role="img" aria-describedby="month-table-cap"></div>
+    <details><summary>Show as table</summary>
+      <table class="data-table"><caption id="month-table-cap">Observations per month</caption><thead><tr><th scope="col">Month</th><th scope="col">Observations</th></tr></thead><tbody id="month-table"></tbody></table>
+    </details>
+  </div>
+  <div class="two-col" id="lists" hidden>
+    <div><h3>Most visited sites</h3><table class="data-table"><thead><tr><th scope="col">Site</th><th scope="col">Observations</th></tr></thead><tbody id="site-table"></tbody></table></div>
+    <div><h3>Species identified by the lab</h3><table class="data-table"><thead><tr><th scope="col">Species</th><th scope="col">Observations</th></tr></thead><tbody id="species-table"></tbody></table></div>
+  </div>
+</section>
+
+<section aria-labelledby="gal-h">
+  <h2 id="gal-h">Latest verified photos</h2>
+  <p>Only photos checked by the lab are shown here.</p>
+  <div class="gallery" id="app-gallery"></div>
+</section>
+
+<script>
+window.APP_PAGE = {
+  url: {{ a.supabase_url | jsonify }}, key: {{ a.supabase_key | jsonify }},
+  verified: {{ a.gallery_status | jsonify }}, rejected: {{ a.rejected_status | jsonify }},
+  gallerySize: {{ a.gallery_size | default: 24 }}
+};
+</script>
+<script src="{{ '/assets/js/seaweed-app.js' | relative_url }}" defer></script>

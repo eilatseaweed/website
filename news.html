@@ -1,0 +1,21 @@
+---
+title: Lab news
+permalink: /news-and-pictures/
+---
+<p class="lead">What's happening in the lab – talks, papers, new people and pictures.</p>
+{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+<nav class="year-nav" aria-label="Jump to year">{% for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}</nav>
+{% for y in years %}
+<h2 class="news-year" id="y{{ y.name }}">{{ y.name }}</h2>
+<ul class="news-list">
+  {% for post in y.items %}
+  <li class="card">
+    {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="body">
+      <p class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

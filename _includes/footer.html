@@ -1,0 +1,22 @@
+{% assign s = site.data.site %}
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <section>
+      <h2>About us</h2>
+      <p>{{ s.about }}</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>T: <a href="tel:{{ s.phone | remove: '-' }}">{{ s.phone }}</a><br>
+      Cell: <a href="tel:{{ s.cell | remove: '-' }}">{{ s.cell }}</a><br>
+      E: <a href="mailto:{{ s.email }}">{{ s.email }}</a><br>
+      {{ s.address }}</p>
+      <p><a href="{{ s.researchgate }}">ResearchGate</a> · <a href="{{ s.scholar }}">Google Scholar</a></p>
+    </section>
+    <section class="footer-logos">
+      <a href="https://www.ocean.org.il/"><img src="{{ '/assets/img/site/ncm-logo.png' | relative_url }}" alt="National Center for Mariculture"></a>
+      <a href="https://www.ocean.org.il/"><img src="{{ '/assets/img/site/iolr-logo.png' | relative_url }}" alt="Israel Oceanographic and Limnological Research"></a>
+    </section>
+  </div>
+  <p class="wrap copyright">© {{ site.time | date: "%Y" }} Eitan Salomon's Eilat Seaweed Lab</p>
+</footer>

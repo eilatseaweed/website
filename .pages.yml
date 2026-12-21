@@ -1,0 +1,113 @@
+# Configuration for Pages CMS (https://pagescms.org) – a free visual editor
+# for this repository. Log in at https://app.pagescms.org with GitHub.
+media:
+  input: assets/img/uploads
+  output: /assets/img/uploads
+content:
+  - name: news
+    label: Lab news
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: image, label: "Main picture (shown in the news list)", type: image }
+      - { name: body, label: Text, type: rich-text }
+  - name: publications
+    label: Publications (papers)
+    type: file
+    path: _data/publications.yml
+    list: true
+    fields:
+      - { name: year, label: Year, type: number, required: true }
+      - { name: authors, label: Authors, type: string }
+      - { name: title, label: Title, type: string, required: true }
+      - { name: journal, label: Journal, type: string }
+      - { name: details, label: "Volume(issue):pages", type: string }
+      - { name: doi, label: "DOI (e.g. 10.3390/md23080320)", type: string }
+      - { name: url, label: "Link (if no DOI)", type: string }
+  - name: media
+    label: Videos, press & reports
+    type: file
+    path: _data/media.yml
+    fields:
+      - { name: sections, label: Sections (order on page), type: string, list: true }
+      - name: items
+        label: Items
+        type: object
+        list: true
+        fields:
+          - { name: section, label: "Section (must match a section name)", type: string }
+          - { name: title, label: Title, type: string }
+          - { name: url, label: Link, type: string }
+          - name: lang
+            label: Language
+            type: select
+            options: { values: [en, he] }
+  - name: people
+    label: People
+    type: file
+    path: _data/people.yml
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: title, label: "Degree (e.g. PhD)", type: string }
+      - { name: role, label: Role, type: string }
+      - name: group
+        label: Group
+        type: select
+        options: { values: [current, former] }
+      - { name: photo, label: Photo, type: image }
+      - { name: email, label: Email, type: string }
+      - { name: phone, label: Phone, type: string }
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string }
+          - { name: url, type: string }
+  - name: research
+    label: Research projects
+    type: collection
+    path: _research
+    view: { fields: [title, order], primary: title }
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: order, label: "Order on page", type: number }
+      - { name: summary, label: "Short summary (card)", type: text }
+      - { name: image, label: "Card picture", type: image }
+      - { name: detail_image, label: "Picture on project page", type: image }
+      - { name: detail_image_alt, label: "Picture description", type: string }
+      - { name: permalink, label: "Address (do not change)", type: string }
+      - { name: body, label: Text, type: rich-text }
+  - name: gallery
+    label: Picture gallery
+    type: file
+    path: _data/gallery.yml
+    list: true
+    fields:
+      - { name: image, label: Picture, type: image }
+      - { name: caption, label: Caption, type: string }
+  - name: site
+    label: Contact details & About text
+    type: file
+    path: _data/site.yml
+    fields:
+      - { name: lab_name, type: string }
+      - { name: tagline, type: string }
+      - { name: about, type: text }
+      - { name: phone, type: string }
+      - { name: cell, type: string }
+      - { name: fax, type: string }
+      - { name: email, type: string }
+      - { name: address, type: string }
+      - { name: researchgate, type: string }
+      - { name: scholar, type: string }

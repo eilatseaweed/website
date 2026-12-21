@@ -1,0 +1,61 @@
+# ------------------------------------------------------------------
+# Peer-reviewed publications. Newest first is not required – the page
+# sorts by year automatically. To add a paper, copy one block and edit it.
+# Fields: year, authors, title, journal, details (volume/pages), doi, url
+# NOTE: starter list compiled from PubMed + lab news. Please check and
+#       complete it from Google Scholar.
+# ------------------------------------------------------------------
+- year: 2025
+  authors: "Lab authors incl. E. Salomon"
+  title: "Effects of artificial illumination and water inlet spray on the growth of the agarophytic seaweed Gracilaria cornea"
+  journal: Frontiers in Marine Science
+  doi: 10.3389/fmars.2025.1640877
+  note: "Title and authors to be verified"
+- year: 2025
+  authors: "Ashkenazi DY, Figueroa FL, Vega J, Ben-Valid S, Paz G, Salomon E, Abelson A, Israel Á"
+  title: "Seaweeds of the Israeli Mediterranean Sea: Nutritional and Biotechnological Potential Through Seasonal and Species Variation"
+  journal: Marine Drugs
+  details: "23(8):320"
+  doi: 10.3390/md23080320
+- year: 2022
+  authors: "Ashkenazi DY, Figueroa FL, Korbee N, García-Sánchez M, Vega J, Ben-Valid S, Paz G, Salomon E, Israel Á, Abelson A"
+  title: "Enhancing Bioproducts in Seaweeds via Sustainable Aquaculture: Antioxidant and Sun-Protection Compounds"
+  journal: Marine Drugs
+  details: "20(12):767"
+  doi: 10.3390/md20120767
+- year: 2019
+  authors: "Lee SG, Salomon E, Yu O, Jez JM"
+  title: "Molecular basis for branched steviol glucoside biosynthesis"
+  journal: Proceedings of the National Academy of Sciences USA
+  details: "116(26):13131–13136"
+  doi: 10.1073/pnas.1902104116
+- year: 2015
+  authors: "Salomon E, Keren N"
+  title: "Acclimation to environmentally relevant Mn concentrations rescues a cyanobacterium from the detrimental effects of iron limitation"
+  journal: Environmental Microbiology
+  details: "17(6):2090–2098"
+  doi: 10.1111/1462-2920.12826
+- year: 2014
+  authors: "Sharon S, Salomon E, Kranzler C, Lis H, Lehmann R, Georg J, Zer H, Hess WR, Keren N"
+  title: "The hierarchy of transition metal homeostasis: iron controls manganese accumulation in a unicellular cyanobacterium"
+  journal: Biochimica et Biophysica Acta – Bioenergetics
+  details: "1837(12):1990–1997"
+  doi: 10.1016/j.bbabio.2014.09.007
+- year: 2013
+  authors: "Salomon E, Bar-Eyal L, Sharon S, Keren N"
+  title: "Balancing photosynthetic electron flow is critical for cyanobacterial acclimation to nitrogen limitation"
+  journal: Biochimica et Biophysica Acta – Bioenergetics
+  details: "1827(3):340–347"
+  doi: 10.1016/j.bbabio.2012.11.010
+- year: 2013
+  authors: "Eppel A, Keren N, Salomon E, Volis S, Rachmilevitch S"
+  title: "The response of Hordeum spontaneum desert ecotype to drought and excessive light intensity is characterized by induction of O2 dependent photochemical activity and anthocyanin accumulation"
+  journal: Plant Science
+  details: "201–202:74–80"
+  doi: 10.1016/j.plantsci.2012.12.002
+- year: 2011
+  authors: "Salomon E, Keren N"
+  title: "Manganese limitation induces changes in the activity and in the organization of photosynthetic complexes in the cyanobacterium Synechocystis sp. strain PCC 6803"
+  journal: Plant Physiology
+  details: "155(1):571–579"
+  doi: 10.1104/pp.110.164269

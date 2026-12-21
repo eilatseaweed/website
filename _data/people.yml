@@ -1,0 +1,88 @@
+# ------------------------------------------------------------------
+# Lab members. Edit here (or in Pages CMS) – no code needed.
+# group: current | former
+# photo: path to an image under /assets/img/people/ (optional)
+# ------------------------------------------------------------------
+- name: Eitan Salomon
+  title: PhD
+  role: Head of the group
+  group: current
+  photo: /assets/img/people/eitan-salomon.jpg
+  email: eitansol@ocean.org.il
+  phone: "+972-58-5095860 (cell), +972-8-6361439 (office)"
+  links:
+    - label: ResearchGate
+      url: https://www.researchgate.net/profile/Eitan-Salomon
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=7zKzRK4AAAAJ
+- name: Lilach Shauli
+  title: B.Sc.-Nutr (R.D)
+  role: Research assistant
+  group: current
+  photo: /assets/img/people/lilach-shauli.jpg
+  email: lilach@ocean.org.il
+- name: Zach Lavie
+  role: PhD student
+  group: current
+  photo: /assets/img/people/zach-lavie.jpg
+  email: zach1226@gmail.com
+- name: Irit Nabet
+  role: MSc student
+  group: current
+  photo: /assets/img/people/irit-nabet.jpg
+  email: iritna@post.bgu.ac.il
+- name: Ariel Shira Stein
+  role: Project student
+  group: current
+  photo: /assets/img/people/ariel-shira-stein.jpg
+  email: ariel@120.co.il
+- name: Yehuda Nachshon
+  role: High-school project student
+  group: current
+  photo: /assets/img/people/yehuda-nachshon.jpg
+
+- name: Amir Avneri
+  title: BSc
+  role: Research assistant
+  group: former
+  photo: /assets/img/people/amir-avneri.jpg
+  email: Amir.avneri@ocean.org.il
+- name: Ron Zenou
+  title: BSc
+  role: Research assistant
+  group: former
+  photo: /assets/img/people/ron-zenou.jpg
+  email: Ron.zenou@ocean.org.il
+- name: Nadav Ben Eliezer
+  role: Guided project student
+  group: former
+  photo: /assets/img/people/nadav-ben-eliezer.jpg
+  email: benenada@post.bgu.ac.il
+- name: Yotam Nicotra
+  role: Guided project student
+  group: former
+  photo: /assets/img/people/yotam-nicotra.jpg
+  email: nicotry@post.bgu.ac.il
+- name: Barak Goralnik
+  role: Guided project student
+  group: former
+  photo: /assets/img/people/barak-goralnik.jpg
+  email: goralnik@post.bgu.ac.il
+- name: Doron Y. Ashkenazi
+  role: Postdoctoral researcher
+  group: former
+  photo: /assets/img/people/doron-ashkenazi.jpg
+  email: doronashkenazi1@gmail.com
+- name: Tanya Hazani
+  role: Guided project student
+  group: former
+  photo: /assets/img/people/placeholder-caulerpa.jpg
+- name: Alon Smith
+  role: Guided project student
+  group: former
+  photo: /assets/img/people/placeholder-seaweeds.jpg
+- name: Noa David
+  role: MSc student
+  group: former
+  photo: /assets/img/people/noa-david.jpg
+  email: davno@post.bgu.ac.il

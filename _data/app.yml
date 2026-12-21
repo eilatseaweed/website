@@ -1,0 +1,15 @@
+# Settings for the "Seaweed of the Bay" (אצות המפרץ) app page.
+# The page reads live data from the app's Supabase database in the visitor's browser.
+name_en: "Seaweed of the Bay"
+name_he: "אצות המפרץ"
+# Address of the app (GitHub Pages of the Eilat-seaweed repository). Change if it moves.
+app_url: https://eilatseaweed.github.io/Eilat-seaweed/
+# Public (publishable) connection details – same values as config.js in the app. Safe to be public.
+supabase_url: https://exyifpqxtgkdymjgwwok.supabase.co
+supabase_key: sb_publishable_LsYnjdi09joKtj28KhbY_w_dB4z4ZQo
+# Only observations with this status appear in the photo gallery (photos are checked by the lab first).
+gallery_status: "מאומת"
+# Observations with this status are left out of the statistics.
+rejected_status: "נדחה"
+# How many photos to show in the gallery.
+gallery_size: 24

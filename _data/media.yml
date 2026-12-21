@@ -1,0 +1,60 @@
+# ------------------------------------------------------------------
+# Videos, popular science, reports and press – shown on the
+# "Publications and pictures" page, grouped by section.
+# section must be one of the section names listed in sections below.
+# lang: en | he  (Hebrew items are shown right-to-left)
+# ------------------------------------------------------------------
+sections:
+  - Online videos
+  - Popular science
+  - Scientific reports
+  - Seaweed in the news (Hebrew)
+  - Seaweed art
+items:
+  - section: Online videos
+    title: "Eitan talks about use of seaweed derived extracts for plastic production. Blue Economy 2024 (Hebrew)"
+    url: https://www.youtube.com/watch?v=F4rJKO2lvaQ
+  - section: Online videos
+    title: "Eitan presents some of his research in Sea the Future 2025"
+    url: https://www.youtube.com/live/CLMhQcdr1jQ?t=1890
+  - section: Online videos
+    title: "אצות ים: המשאב הבר־קיימא שמפתיע את העולם"
+    url: https://www.youtube.com/watch?v=dlDb9PQ3dzI
+    lang: he
+  - section: Popular science
+    title: "Short interview with Eitan for \"Shmurat Teva\" (Biology teachers magazine, p.42)"
+    url: /assets/files/shmurat-teva-interview.pdf
+  - section: Scientific reports
+    title: "2018 Monitoring of the marine environment in Kinnet effluent canal and its surroundings, Eilat, Israel (with chapter on macroalgae)"
+    url: "https://www.sviva.gov.il/InfoServices/ReservoirInfo/FreedomofInformation/Documents/%D7%99%D7%9D%20%D7%95%D7%97%D7%95%D7%A4%D7%99%D7%9D/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA%20%D7%A0%D7%99%D7%98%D7%95%D7%A8%20%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA/nituryamitkint13122018.pdf"
+  - section: Seaweed in the news (Hebrew)
+    title: "כתבה על חברת סינובל בעיתון PlasticTime (PDF)"
+    url: /assets/files/plastictime-sinobel-article.pdf
+    lang: he
+  - section: Seaweed in the news (Hebrew)
+    title: "מחקר: אצות הים התיכון עשירות בתכונות יוצאות דופן בזכות ה\"חממה האקולוגית\""
+    url: https://www.ynet.co.il/environment-science/article/h1nps00znel
+    lang: he
+  - section: Seaweed in the news (Hebrew)
+    title: "פיתוח: \"אצות מועשרות\" בעלות ערכים תזונתיים גבוהים במיוחד"
+    url: https://www.ynet.co.il/environment-science/article/hyfruhacc
+    lang: he
+  - section: Seaweed in the news (Hebrew)
+    title: "ענף האצות - מנוע צמיחה ירוק לחקלאות הישראלית"
+    url: /assets/files/seaweed-industry-green-growth-engine.pdf
+    lang: he
+  - section: Seaweed in the news (Hebrew)
+    title: "לא רק על הסושי! משרד החקלאות מציג: כך יהפכו האצות לחומר גלם בקולינריה הישראלית ואף מעבר לה"
+    url: https://www.gov.il/he/Departments/publications/reports/seaweed_conference
+    lang: he
+  - section: Seaweed in the news (Hebrew)
+    title: "דו\"ח שהוגש למשרד החקלאות על מצב גידול האצות בארץ (2018)"
+    url: /assets/files/seaweed-cultivation-report-ministry-of-agriculture-2018.pdf
+    lang: he
+  - section: Seaweed in the news (Hebrew)
+    title: "היתרונות הבריאותיים של אצות ים"
+    url: https://www.mako.co.il/health-wellness/healthy-nutrition/Article-6b49f933f545471027.htm
+    lang: he
+  - section: Seaweed art
+    title: "Love and longing in the seaweed album (Public Domain Review)"
+    url: https://publicdomainreview.org/essay/love-and-longing-in-the-seaweed-album
