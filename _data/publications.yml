@@ -6,6 +6,18 @@
 #       complete it from Google Scholar.
 # ------------------------------------------------------------------
 - year: 2025
+  authors: "Salomon E"
+  title: "Photosynthetic Traits of Commercially Important Red Seaweed"
+  journal: "In: Biotechnological Interventions to Aid Commercial Seaweed Farming (Springer, Singapore)"
+  details: "pp. 239–256 (book chapter)"
+  doi: 10.1007/978-981-97-9427-0_11
+- year: 2025
+  authors: "Shauli L, Salomon E"
+  title: "A Simple Method for Measuring Agar Gel Strength"
+  journal: Phycology
+  details: "5(1):6"
+  doi: 10.3390/phycology5010006
+- year: 2025
   authors: "Lab authors incl. E. Salomon"
   title: "Effects of artificial illumination and water inlet spray on the growth of the agarophytic seaweed Gracilaria cornea"
   journal: Frontiers in Marine Science
