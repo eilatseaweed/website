@@ -58,8 +58,10 @@ content:
     list: true
     fields:
       - { name: name, label: Name, type: string, required: true }
+      - { name: name_he, label: "שם בעברית", type: string }
       - { name: title, label: "Degree (e.g. PhD)", type: string }
       - { name: role, label: Role, type: string }
+      - { name: role_he, label: "תפקיד בעברית", type: string }
       - name: group
         label: Group
         type: select
@@ -87,7 +89,23 @@ content:
       - { name: detail_image, label: "Picture on project page", type: image }
       - { name: detail_image_alt, label: "Picture description", type: string }
       - { name: permalink, label: "Address (do not change)", type: string }
+      - { name: ref, label: "Link to Hebrew version (do not change)", type: string }
       - { name: body, label: Text, type: rich-text }
+  - name: research_he
+    label: "מחקר (עברית)"
+    type: collection
+    path: _research/he
+    view: { fields: [title, order], primary: title }
+    fields:
+      - { name: title, label: "כותרת", type: string }
+      - { name: order, label: "סדר בעמוד", type: number }
+      - { name: summary, label: "תקציר קצר (לכרטיס)", type: text }
+      - { name: image, label: "תמונת כרטיס", type: image }
+      - { name: detail_image, label: "תמונה בעמוד הפרויקט", type: image }
+      - { name: detail_image_alt, label: "תיאור התמונה", type: string }
+      - { name: permalink, label: "כתובת (לא לשנות)", type: string }
+      - { name: ref, label: "קישור לגרסה האנגלית (לא לשנות)", type: string }
+      - { name: body, label: "טקסט", type: rich-text }
   - name: gallery
     label: Picture gallery
     type: file
@@ -102,12 +120,16 @@ content:
     path: _data/site.yml
     fields:
       - { name: lab_name, type: string }
+      - { name: lab_name_he, label: "שם המעבדה בעברית", type: string }
       - { name: tagline, type: string }
+      - { name: tagline_he, label: "כותרת משנה בעברית", type: string }
       - { name: about, type: text }
+      - { name: about_he, label: "אודות בעברית", type: text }
       - { name: phone, type: string }
       - { name: cell, type: string }
       - { name: fax, type: string }
       - { name: email, type: string }
       - { name: address, type: string }
+      - { name: address_he, label: "כתובת בעברית", type: string }
       - { name: researchgate, type: string }
       - { name: scholar, type: string }

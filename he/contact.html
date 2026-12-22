@@ -1,0 +1,21 @@
+---
+lang: he
+ref: contact
+title: צור קשר
+permalink: /he/contact/
+---
+{% assign s = site.data.site %}
+<div class="contact-grid">
+  <div>
+    <h2>המעבדה של איתן</h2>
+    <dl>
+      <dt>טלפון</dt><dd><a href="tel:{{ s.phone | remove: '-' }}" dir="ltr">{{ s.phone }}</a></dd>
+      <dt>נייד</dt><dd><a href="tel:{{ s.cell | remove: '-' }}" dir="ltr">{{ s.cell }}</a></dd>
+      <dt>פקס</dt><dd dir="ltr" style="text-align:end">{{ s.fax }}</dd>
+      <dt>דוא״ל</dt><dd><a href="mailto:{{ s.email }}" dir="ltr">{{ s.email }}</a></dd>
+      <dt>כתובת למשלוח דואר</dt><dd>{{ s.address_he }}</dd>
+    </dl>
+    <p>המרכז הלאומי לחקלאות ימית, חקר ימים ואגמים לישראל, החוף הצפוני, אילת.</p>
+  </div>
+  <img src="{{ '/assets/img/site/logo-mountains.jpg' | relative_url }}" alt="הלוגו של מעבדת האצות באילת" style="border-radius:10px">
+</div>

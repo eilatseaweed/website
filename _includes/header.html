@@ -1,17 +1,20 @@
-<a class="skip-link" href="#main">Skip to content</a>
+{% assign lang = page.lang | default: site.lang %}{% assign t = site.data.i18n[lang] %}
+{% assign alt = nil %}{% if page.ref %}{% assign docs = site.pages | concat: site.research %}{% assign alt = docs | where: "ref", page.ref | where: "lang", t.switch_lang | first %}{% endif %}
+{% if alt %}{% assign alt_url = alt.url %}{% else %}{% assign alt_url = site.data.i18n[t.switch_lang].home %}{% endif %}
+<a class="skip-link" href="#main">{{ t.skip }}</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">
+    <a class="brand" href="{{ t.home | relative_url }}">
       <img src="{{ '/assets/img/site/lab-logo.png' | relative_url }}" alt="" width="56" height="56">
-      <span>Eilat Seaweed Lab</span>
+      <span>{{ t.brand }}</span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" aria-label="Main">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">{{ t.menu }}</button>
+    <nav id="site-nav" aria-label="{{ t.nav_label }}">
       <ul>
-        {% assign nav = "Home|/,People|/people/,Lab news|/news-and-pictures/,Publications|/publications-and-pictures/,Research|/projects/,Seaweed app|/seaweed-app/,Contact|/contact/" | split: "," %}
-        {% for item in nav %}{% assign p = item | split: "|" %}
-        <li><a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a></li>
+        {% for item in t.nav %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}{% if item.en %} hreflang="en"{% endif %}>{{ item.label }}</a></li>
         {% endfor %}
+        <li class="lang-switch"><a href="{{ alt_url | relative_url }}" lang="{{ t.switch_lang }}" hreflang="{{ t.switch_lang }}" aria-label="{{ t.switch_aria }}">{{ t.switch }}</a></li>
       </ul>
     </nav>
     <a class="partner" href="https://www.ocean.org.il/" aria-label="Israel Oceanographic and Limnological Research – National Center for Mariculture">

@@ -1,0 +1,62 @@
+---
+lang: he
+ref: app
+title: אצות המפרץ – אפליקציית מדע אזרחי
+permalink: /he/seaweed-app/
+summary: הצטרפו לאפליקציית המדע האזרחי שלנו, צלמו אצות בחופי אילת וראו מה הקהילה כבר מצאה.
+---
+{% assign a = site.data.app %}
+<p class="lead">כל אחד יכול לעזור לנו למפות את האצות של מפרץ אילת. מצלמים אצה בחוף או בשנירקול, האפליקציה רושמת איפה ומתי, והמעבדה שלנו מזהה אותה. כאן אפשר לראות מה נמצא עד עכשיו.</p>
+
+<section class="app-join" aria-labelledby="join-h">
+  <div>
+    <h2 id="join-h">הצטרפו לאפליקציה</h2>
+    <p>פותחים את הקישור בטלפון (כרום באנדרואיד, ספארי באייפון) ומוסיפים למסך הבית. לא צריך הרשמה, רק כינוי.</p>
+    <p><a class="btn-primary" href="{{ a.app_url }}">לאפליקציה</a></p>
+  </div>
+  <figure class="qr">
+    <img src="{{ '/assets/img/app/app-qr.svg' | relative_url }}" alt="קוד QR לאפליקציה" width="200" height="200">
+    <figcaption>סרקו כדי לפתוח את האפליקציה</figcaption>
+  </figure>
+</section>
+
+<section aria-labelledby="stats-h">
+  <h2 id="stats-h">עד עכשיו</h2>
+  <p id="app-status" class="app-status" role="status">טוען נתונים עדכניים…</p>
+  <dl class="stat-tiles" id="stat-tiles" hidden>
+    <div><dt>תצפיות</dt><dd id="s-total">–</dd></div>
+    <div><dt>אומתו במעבדה</dt><dd id="s-verified">–</dd></div>
+    <div><dt>מינים שזוהו</dt><dd id="s-species">–</dd></div>
+    <div><dt>אתרים</dt><dd id="s-sites">–</dd></div>
+    <div><dt>משתתפים</dt><dd id="s-people">–</dd></div>
+  </dl>
+  <div id="month-wrap" hidden>
+    <h3>תצפיות לפי חודש</h3>
+    <div class="bars" id="month-bars" role="img" aria-describedby="month-table-cap"></div>
+    <details><summary>הצג כטבלה</summary>
+      <table class="data-table"><caption id="month-table-cap">תצפיות לפי חודש</caption><thead><tr><th scope="col">חודש</th><th scope="col">תצפיות</th></tr></thead><tbody id="month-table"></tbody></table>
+    </details>
+  </div>
+  <div class="two-col" id="lists" hidden>
+    <div><h3>האתרים הפופולריים</h3><table class="data-table"><thead><tr><th scope="col">אתר</th><th scope="col">תצפיות</th></tr></thead><tbody id="site-table"></tbody></table></div>
+    <div><h3>מינים שזוהו במעבדה</h3><table class="data-table"><thead><tr><th scope="col">מין</th><th scope="col">תצפיות</th></tr></thead><tbody id="species-table"></tbody></table></div>
+  </div>
+</section>
+
+<section aria-labelledby="gal-h">
+  <h2 id="gal-h">התמונות המאומתות האחרונות</h2>
+  <p>מוצגות כאן רק תמונות שנבדקו במעבדה.</p>
+  <div class="gallery" id="app-gallery"></div>
+</section>
+
+<script>
+window.APP_PAGE = {
+  url: {{ a.supabase_url | jsonify }}, key: {{ a.supabase_key | jsonify }},
+  verified: {{ a.gallery_status | jsonify }}, rejected: {{ a.rejected_status | jsonify }},
+  gallerySize: {{ a.gallery_size | default: 24 }},
+  t: { locale: 'he-IL', other: 'מיקום אחר', none: 'עדיין אין', empty: 'עדיין אין תצפיות – היו הראשונים!',
+       obs: 'תצפיות', updated: 'נתונים חיים מהאפליקציה, עודכנו ב־', unavailable: 'הנתונים אינם זמינים כרגע. נסו שוב מאוחר יותר.',
+       galEmpty: 'תמונות מאומתות יופיעו כאן בקרוב.', galUnavailable: 'התמונות אינן זמינות כרגע.', seaweed: 'אצה', unidentified: 'לא זוהתה' }
+};
+</script>
+<script src="{{ '/assets/js/seaweed-app.js' | relative_url }}" defer></script>

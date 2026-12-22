@@ -14,7 +14,9 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "", type: research }
-    values: { layout: research }
+    values: { layout: research, lang: en }
+  - scope: { path: "_research/he", type: research }
+    values: { layout: research, lang: he }
   - scope: { path: "" }
     values: { layout: page }
 exclude:

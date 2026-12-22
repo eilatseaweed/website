@@ -1,16 +1,16 @@
-{% assign s = site.data.site %}
+{% assign s = site.data.site %}{% assign lang = page.lang | default: site.lang %}{% assign t = site.data.i18n[lang] %}{% if lang == "he" %}{% assign about = s.about_he %}{% assign address = s.address_he %}{% else %}{% assign about = s.about %}{% assign address = s.address %}{% endif %}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <section>
-      <h2>About us</h2>
-      <p>{{ s.about }}</p>
+      <h2>{{ t.about_h }}</h2>
+      <p>{{ about }}</p>
     </section>
     <section>
-      <h2>Contact</h2>
-      <p>T: <a href="tel:{{ s.phone | remove: '-' }}">{{ s.phone }}</a><br>
-      Cell: <a href="tel:{{ s.cell | remove: '-' }}">{{ s.cell }}</a><br>
-      E: <a href="mailto:{{ s.email }}">{{ s.email }}</a><br>
-      {{ s.address }}</p>
+      <h2>{{ t.contact_h }}</h2>
+      <p>{{ t.phone }}: <a dir="ltr" href="tel:{{ s.phone | remove: '-' }}">{{ s.phone }}</a><br>
+      {{ t.cell }}: <a dir="ltr" href="tel:{{ s.cell | remove: '-' }}">{{ s.cell }}</a><br>
+      {{ t.email }}: <a href="mailto:{{ s.email }}">{{ s.email }}</a><br>
+      {{ address }}</p>
       <p><a href="{{ s.researchgate }}">ResearchGate</a> · <a href="{{ s.scholar }}">Google Scholar</a></p>
     </section>
     <section class="footer-logos">

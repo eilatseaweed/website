@@ -1,0 +1,26 @@
+---
+lang: he
+ref: research
+title: המחקר שלנו
+permalink: /he/projects/
+---
+<p class="lead">תחומי המחקר שלנו – בחרו פרויקט לפרטים נוספים.</p>
+{% assign projects = site.research | where: "lang", "he" | sort: "order" %}
+<ul class="grid" role="list" style="list-style:none;padding:0">
+  {% for r in projects %}
+  <li class="card">
+    {% if r.image %}<img src="{{ r.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="body"><h3><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3><p>{{ r.summary }}</p></div>
+  </li>
+  {% endfor %}
+  <li class="card">
+    <img src="{{ '/assets/img/research/your-project.jpg' | relative_url }}" alt="" loading="lazy">
+    <div class="body"><h3><a href="{{ '/he/contact/' | relative_url }}">הפרויקט שלך!</a></h3><p>יש לך רעיון מעניין שקשור לאצות או לשימושים בהן? צרו קשר ונקבע פגישה.</p></div>
+  </li>
+</ul>
+<h2>גופים מממנים</h2>
+<ul class="funders">
+  {% for f in site.data.funders %}
+  <li>{% if f.url %}<a href="{{ f.url }}">{% endif %}<img src="{{ f.logo | relative_url }}" alt="{{ f.name }}" loading="lazy">{% if f.url %}</a>{% endif %}</li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,45 @@
+# Interface texts in English and Hebrew (menu, footer, buttons).
+en:
+  skip: Skip to content
+  menu: Menu
+  brand: Eilat Seaweed Lab
+  nav_label: Main
+  switch: עברית
+  switch_lang: he
+  switch_aria: גרסה בעברית
+  about_h: About us
+  contact_h: Contact
+  phone: T
+  cell: Cell
+  email: E
+  home: /
+  nav:
+    - { label: Home, url: / }
+    - { label: People, url: /people/ }
+    - { label: Lab news, url: /news-and-pictures/ }
+    - { label: Publications, url: /publications-and-pictures/ }
+    - { label: Research, url: /projects/ }
+    - { label: Seaweed app, url: /seaweed-app/ }
+    - { label: Contact, url: /contact/ }
+he:
+  skip: דילוג לתוכן
+  menu: תפריט
+  brand: מעבדת האצות באילת
+  nav_label: ראשי
+  switch: English
+  switch_lang: en
+  switch_aria: English version
+  about_h: אודותינו
+  contact_h: יצירת קשר
+  phone: טל׳
+  cell: נייד
+  email: דוא״ל
+  home: /he/
+  nav:
+    - { label: בית, url: /he/ }
+    - { label: אנשים, url: /he/people/ }
+    - { label: חדשות, url: /news-and-pictures/, en: true }
+    - { label: פרסומים, url: /publications-and-pictures/, en: true }
+    - { label: מחקר, url: /he/projects/ }
+    - { label: אצות המפרץ, url: /he/seaweed-app/ }
+    - { label: צור קשר, url: /he/contact/ }

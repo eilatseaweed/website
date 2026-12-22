@@ -4,6 +4,8 @@
 # photo: path to an image under /assets/img/people/ (optional)
 # ------------------------------------------------------------------
 - name: Eitan Salomon
+  name_he: "איתן סלומון"
+  role_he: "ראש הקבוצה"
   title: PhD
   role: Head of the group
   group: current
@@ -16,72 +18,100 @@
     - label: Google Scholar
       url: https://scholar.google.com/citations?user=7zKzRK4AAAAJ
 - name: Lilach Shauli
+  name_he: "לילך שאולי"
+  role_he: "עוזרת מחקר"
   title: B.Sc.-Nutr (R.D)
   role: Research assistant
   group: current
   photo: /assets/img/people/lilach-shauli.jpg
   email: lilach@ocean.org.il
 - name: Zach Lavie
+  name_he: "צח לביא"
+  role_he: "דוקטורנט"
   role: PhD student
   group: current
   photo: /assets/img/people/zach-lavie.jpg
   email: zach1226@gmail.com
 - name: Irit Nabet
+  name_he: "אירית נבט"
+  role_he: "סטודנטית לתואר שני"
   role: MSc student
   group: current
   photo: /assets/img/people/irit-nabet.jpg
   email: iritna@post.bgu.ac.il
 - name: Ariel Shira Stein
+  name_he: "אריאל שירה שטיין"
+  role_he: "סטודנטית בפרויקט"
   role: Project student
   group: current
   photo: /assets/img/people/ariel-shira-stein.jpg
   email: ariel@120.co.il
 - name: Yehuda Nachshon
+  name_he: "יהודה נחשון"
+  role_he: "תלמיד תיכון בפרויקט מחקר"
   role: High-school project student
   group: current
   photo: /assets/img/people/yehuda-nachshon.jpg
 
 - name: Amir Avneri
+  name_he: "אמיר אבנרי"
+  role_he: "עוזר מחקר"
   title: BSc
   role: Research assistant
   group: former
   photo: /assets/img/people/amir-avneri.jpg
   email: Amir.avneri@ocean.org.il
 - name: Ron Zenou
+  name_he: "רון זנו"
+  role_he: "עוזר מחקר"
   title: BSc
   role: Research assistant
   group: former
   photo: /assets/img/people/ron-zenou.jpg
   email: Ron.zenou@ocean.org.il
 - name: Nadav Ben Eliezer
+  name_he: "נדב בן אליעזר"
+  role_he: "סטודנט בפרויקט מודרך"
   role: Guided project student
   group: former
   photo: /assets/img/people/nadav-ben-eliezer.jpg
   email: benenada@post.bgu.ac.il
 - name: Yotam Nicotra
+  name_he: "יותם ניקוטרה"
+  role_he: "סטודנט בפרויקט מודרך"
   role: Guided project student
   group: former
   photo: /assets/img/people/yotam-nicotra.jpg
   email: nicotry@post.bgu.ac.il
 - name: Barak Goralnik
+  name_he: "ברק גורלניק"
+  role_he: "סטודנט בפרויקט מודרך"
   role: Guided project student
   group: former
   photo: /assets/img/people/barak-goralnik.jpg
   email: goralnik@post.bgu.ac.il
 - name: Doron Y. Ashkenazi
+  name_he: "דורון י. אשכנזי"
+  role_he: "חוקר בתר־דוקטורט"
   role: Postdoctoral researcher
   group: former
   photo: /assets/img/people/doron-ashkenazi.jpg
   email: doronashkenazi1@gmail.com
 - name: Tanya Hazani
+  name_he: "טניה חזני"
+  role_he: "סטודנטית בפרויקט מודרך"
   role: Guided project student
   group: former
   photo: /assets/img/people/placeholder-caulerpa.jpg
 - name: Alon Smith
+  name_he: "אלון סמית"
+  role_he: "סטודנט בפרויקט מודרך"
   role: Guided project student
   group: former
   photo: /assets/img/people/placeholder-seaweeds.jpg
 - name: Noa David
+  name_he: "נועה דוד"
+  role_he: "סטודנטית לתואר שני"
   role: MSc student
   group: former
   photo: /assets/img/people/noa-david.jpg

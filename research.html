@@ -1,9 +1,11 @@
 ---
+lang: en
+ref: research
 title: Our research
 permalink: /projects/
 ---
 <p class="lead">Our research interests – select a project for details.</p>
-{% assign projects = site.research | sort: "order" %}
+{% assign projects = site.research | where: "lang", "en" | sort: "order" %}
 <ul class="grid" role="list" style="list-style:none;padding:0">
   {% for r in projects %}
   <li class="card">

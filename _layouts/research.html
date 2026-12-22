@@ -2,7 +2,7 @@
 layout: default
 ---
 <article class="wrap narrow research-detail">
-  <p class="back"><a href="{{ '/projects/' | relative_url }}">← All research</a></p>
+  {% if page.lang == "he" %}<p class="back"><a href="{{ '/he/projects/' | relative_url }}">→ כל תחומי המחקר</a></p>{% else %}<p class="back"><a href="{{ '/projects/' | relative_url }}">← All research</a></p>{% endif %}
   <h1 class="page-title">{{ page.title }}</h1>
   {% assign img = page.detail_image | default: page.image %}
   {% if img %}<img class="detail-img" src="{{ img | relative_url }}" alt="{{ page.detail_image_alt | default: '' }}">{% endif %}

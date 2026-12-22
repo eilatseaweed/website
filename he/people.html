@@ -1,0 +1,25 @@
+---
+lang: he
+ref: people
+title: אנשים
+permalink: /he/people/
+---
+{% assign groups = "current|חברי הקבוצה,former|בוגרי המעבדה" | split: "," %}
+{% for grp in groups %}{% assign g = grp | split: "|" %}
+<h2>{{ g[1] }}</h2>
+<ul class="grid people" role="list" style="list-style:none;padding:0">
+  {% assign members = site.data.people | where: "group", g[0] %}
+  {% for p in members %}
+  <li class="card">
+    {% if p.photo %}<img src="{{ p.photo | relative_url }}" alt="{{ p.name_he | default: p.name }}" loading="lazy">{% endif %}
+    <div class="body">
+      <h3>{{ p.name_he | default: p.name }}{% if p.title %}, <small><bdi>{{ p.title }}</bdi></small>{% endif %}</h3>
+      <p class="role">{{ p.role_he | default: p.role }}</p>
+      {% if p.email %}<p><a href="mailto:{{ p.email }}" dir="ltr">{{ p.email }}</a></p>{% endif %}
+      {% if p.phone %}<p dir="ltr" style="text-align:end">{{ p.phone }}</p>{% endif %}
+      {% if p.links %}<p>{% for l in p.links %}<a href="{{ l.url }}" dir="ltr" style="white-space:nowrap">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
