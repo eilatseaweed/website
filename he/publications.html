@@ -1,0 +1,38 @@
+---
+lang: he
+ref: publications
+title: פרסומים ותמונות
+permalink: /he/publications/
+---
+{% assign sec_he = "Online videos|סרטונים,Popular science|מדע פופולרי,Scientific reports|דוחות מדעיים,Seaweed in the news (Hebrew)|אצות בתקשורת,Seaweed art|אמנות אצות" | split: "," %}
+<h2>מאמרים</h2>
+<p>הרשימה המלאה של הפרסומים של איתן נמצאת ב־<a href="{{ site.data.site.scholar }}" dir="ltr">Google Scholar</a> וב־<a href="{{ site.data.site.researchgate }}" dir="ltr">ResearchGate</a>. המאמרים עצמם באנגלית.</p>
+{% assign byyear = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% for y in byyear %}
+<h3 class="pub-year">{{ y.name }}</h3>
+<ul class="pubs" lang="en" dir="ltr">
+  {% for p in y.items %}
+  <li>
+    {{ p.authors }}. <span class="title">{{ p.title }}</span>. <span class="journal">{{ p.journal }}</span>{% if p.details %} {{ p.details }}{% endif %}.
+    {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% elsif p.url %}<a href="{{ p.url }}">Link</a>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+{% for sec in site.data.media.sections %}
+{% assign title = sec %}{% for s in sec_he %}{% assign pair = s | split: "|" %}{% if pair[0] == sec %}{% assign title = pair[1] %}{% endif %}{% endfor %}
+<h2>{{ title }}</h2>
+<ul class="media-list">
+  {% assign items = site.data.media.items | where: "section", sec %}
+  {% for it in items %}<li{% if it.lang == "he" %} lang="he"{% else %} lang="en" dir="ltr" style="text-align:end"{% endif %}><a href="{{ it.url | relative_url }}">{{ it.title }}</a></li>{% endfor %}
+</ul>
+{% endfor %}
+
+<h2>גלריית תמונות</h2>
+<p>צילום: איתן סלומון, שי רפאל</p>
+<div class="gallery">
+  {% for g in site.data.gallery %}
+  <figure><a href="{{ g.image | relative_url }}"><img src="{{ g.image | relative_url }}" alt="{{ g.caption }}" loading="lazy"></a><figcaption lang="en" dir="ltr">{{ g.caption }}</figcaption></figure>
+  {% endfor %}
+</div>

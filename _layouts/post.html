@@ -1,13 +1,24 @@
 ---
 layout: default
 ---
+{% assign he = false %}{% if page.lang == "he" %}{% assign he = true %}{% endif %}
+{% assign same = site.posts | where: "lang", page.lang %}
+{% assign newer = nil %}{% assign older = nil %}
+{% for p in same %}{% if p.url == page.url %}{% assign i_newer = forloop.index0 | minus: 1 %}{% assign i_older = forloop.index0 | plus: 1 %}{% if forloop.first == false %}{% assign newer = same[i_newer] %}{% endif %}{% assign older = same[i_older] %}{% endif %}{% endfor %}
 <article class="wrap narrow post">
+  {% if he %}
+  {% assign months = "ינואר,פברואר,מרץ,אפריל,מאי,יוני,יולי,אוגוסט,ספטמבר,אוקטובר,נובמבר,דצמבר" | split: "," %}{% assign m = page.date | date: "%-m" | minus: 1 %}
+  <p class="back"><a href="{{ '/he/news/' | relative_url }}">→ כל החדשות</a></p>
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d" }} ב{{ months[m] }} {{ page.date | date: "%Y" }}</time></p>
+  {% else %}
   <p class="back"><a href="{{ '/news-and-pictures/' | relative_url }}">← All news</a></p>
   <h1 class="page-title">{{ page.title }}</h1>
   <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  {% endif %}
   {% assign src_new = 'src="' | append: site.baseurl | append: '/' %}{% assign href_new = 'href="' | append: site.baseurl | append: '/' %}{% assign body = content | replace: 'src="/', src_new | replace: 'href="/', href_new %}<div class="prose">{{ body }}</div>
-  <nav class="post-nav" aria-label="More news">
-    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
-    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  <nav class="post-nav" aria-label="{% if he %}חדשות נוספות{% else %}More news{% endif %}">
+    {% if older %}<a href="{{ older.url | relative_url }}">{% if he %}→{% else %}←{% endif %} {{ older.title }}</a>{% endif %}
+    {% if newer %}<a class="next" href="{{ newer.url | relative_url }}">{{ newer.title }} {% if he %}←{% else %}→{% endif %}</a>{% endif %}
   </nav>
 </article>

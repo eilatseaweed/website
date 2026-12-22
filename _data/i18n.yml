@@ -38,8 +38,8 @@ he:
   nav:
     - { label: בית, url: /he/ }
     - { label: אנשים, url: /he/people/ }
-    - { label: חדשות, url: /news-and-pictures/, en: true }
-    - { label: פרסומים, url: /publications-and-pictures/, en: true }
+    - { label: חדשות, url: /he/news/ }
+    - { label: פרסומים, url: /he/publications/ }
     - { label: מחקר, url: /he/projects/ }
     - { label: אצות המפרץ, url: /he/seaweed-app/ }
     - { label: צור קשר, url: /he/contact/ }

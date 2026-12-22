@@ -1,5 +1,5 @@
 {% assign lang = page.lang | default: site.lang %}{% assign t = site.data.i18n[lang] %}
-{% assign alt = nil %}{% if page.ref %}{% assign docs = site.pages | concat: site.research %}{% assign alt = docs | where: "ref", page.ref | where: "lang", t.switch_lang | first %}{% endif %}
+{% assign alt = nil %}{% if page.ref %}{% assign docs = site.pages | concat: site.research %}{% assign alt = docs | where: "ref", page.ref | where: "lang", t.switch_lang | first %}{% elsif page.collection == "posts" %}{% assign alt = site.posts | where: "slug", page.slug | where: "lang", t.switch_lang | first %}{% endif %}
 {% if alt %}{% assign alt_url = alt.url %}{% else %}{% assign alt_url = site.data.i18n[t.switch_lang].home %}{% endif %}
 <a class="skip-link" href="#main">{{ t.skip }}</a>
 <header class="site-header">

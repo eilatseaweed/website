@@ -13,26 +13,26 @@ permalink: /he/
 </section>
 <nav class="tiles" aria-label="ניווט מהיר">
   <a class="tile t-navy" href="{{ '/he/people/' | relative_url }}"><h2>מי אנחנו?</h2><p>הכירו את חברי הקבוצה</p></a>
-  <a class="tile t-blue" href="{{ '/news-and-pictures/' | relative_url }}" hreflang="en"><h2>מה חדש?</h2><p>חדשות המעבדה (באנגלית)</p></a>
+  <a class="tile t-blue" href="{{ '/he/news/' | relative_url }}"><h2>מה חדש?</h2><p>חדשות המעבדה</p></a>
   <a class="tile t-green" href="{{ '/he/projects/' | relative_url }}"><h2>המחקר שלנו</h2><p>פרויקטים נוכחיים וקודמים</p></a>
   <a class="tile t-yellow" href="{{ '/he/contact/' | relative_url }}"><h2>רוצים להצטרף?</h2><p>צרו קשר</p></a>
 </nav>
 <section class="section">
   <div class="wrap">
     <h2>חדשות אחרונות</h2>
-    <p class="en-note">החדשות מתפרסמות באנגלית.</p>
-    <ul class="news-list" lang="en" dir="ltr">
-      {% for post in site.posts limit:3 %}
+    {% assign months = "ינואר,פברואר,מרץ,אפריל,מאי,יוני,יולי,אוגוסט,ספטמבר,אוקטובר,נובמבר,דצמבר" | split: "," %}{% assign he_posts = site.posts | where: "lang", "he" %}
+    <ul class="news-list">
+      {% for post in he_posts limit:3 %}{% assign m = post.date | date: "%-m" | minus: 1 %}
       <li class="card">
         <img src="{{ post.image | default: '/assets/img/people/placeholder-seaweeds.jpg' | relative_url }}" alt="" loading="lazy">
         <div class="body">
-          <p class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+          <p class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d" }} ב{{ months[m] }} {{ post.date | date: "%Y" }}</time></p>
           <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
           <p class="excerpt">{{ post.content | markdownify | strip_html | truncatewords: 22 }}</p>
         </div>
       </li>
       {% endfor %}
     </ul>
-    <p><a href="{{ '/news-and-pictures/' | relative_url }}" hreflang="en">לכל החדשות ←</a></p>
+    <p><a href="{{ '/he/news/' | relative_url }}">לכל החדשות ←</a></p>
   </div>
 </section>

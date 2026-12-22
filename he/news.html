@@ -1,0 +1,25 @@
+---
+lang: he
+ref: news
+title: חדשות המעבדה
+permalink: /he/news/
+---
+<p class="lead">מה קורה במעבדה: הרצאות, מאמרים, אנשים חדשים ותמונות.</p>
+{% assign months = "ינואר,פברואר,מרץ,אפריל,מאי,יוני,יולי,אוגוסט,ספטמבר,אוקטובר,נובמבר,דצמבר" | split: "," %}
+{% assign years = site.posts | where: "lang", "he" | group_by_exp: "p", "p.date | date: '%Y'" %}
+<nav class="year-nav" aria-label="מעבר לשנה">{% for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}</nav>
+{% for y in years %}
+<h2 class="news-year" id="y{{ y.name }}">{{ y.name }}</h2>
+<ul class="news-list">
+  {% for post in y.items %}{% assign m = post.date | date: "%-m" | minus: 1 %}
+  <li class="card">
+    <img src="{{ post.image | default: '/assets/img/people/placeholder-seaweeds.jpg' | relative_url }}" alt="" loading="lazy">
+    <div class="body">
+      <p class="date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d" }} ב{{ months[m] }} {{ post.date | date: "%Y" }}</time></p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="excerpt">{{ post.content | markdownify | strip_html | truncatewords: 22 }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

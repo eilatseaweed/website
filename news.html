@@ -1,9 +1,11 @@
 ---
+lang: en
+ref: news
 title: Lab news
 permalink: /news-and-pictures/
 ---
 <p class="lead">What's happening in the lab – talks, papers, new people and pictures.</p>
-{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% assign years = site.posts | where: "lang", "en" | group_by_exp: "p", "p.date | date: '%Y'" %}
 <nav class="year-nav" aria-label="Jump to year">{% for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}</nav>
 {% for y in years %}
 <h2 class="news-year" id="y{{ y.name }}">{{ y.name }}</h2>

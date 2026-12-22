@@ -12,7 +12,9 @@ collections:
     output: true
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post }
+    values: { layout: post, lang: en }
+  - scope: { path: "_posts/he", type: posts }
+    values: { layout: post, lang: he, permalink: "/he/post/:title/" }
   - scope: { path: "", type: research }
     values: { layout: research, lang: en }
   - scope: { path: "_research/he", type: research }
