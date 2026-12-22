@@ -17,8 +17,9 @@
         <li class="lang-switch"><a href="{{ alt_url | relative_url }}" lang="{{ t.switch_lang }}" hreflang="{{ t.switch_lang }}" aria-label="{{ t.switch_aria }}">{{ t.switch }}</a></li>
       </ul>
     </nav>
-    <a class="partner" href="https://www.ocean.org.il/" aria-label="Israel Oceanographic and Limnological Research – National Center for Mariculture">
-      <img src="{{ '/assets/img/site/ncm-logo-' | append: lang | append: '.png' | relative_url }}" alt="" height="40">
+    <a class="partner" href="https://www.ocean.org.il/" title="{% if lang == "he" %}חקר ימים ואגמים לישראל – המכון הלאומי לחקלאות וביוטכנולוגיה ימית{% else %}Israel Oceanographic and Limnological Research – The National Center for Mariculture and Biotechnology{% endif %}">
+      <img class="p-full" src="{{ '/assets/img/site/ncm-logo-' | append: lang | append: '.png' | relative_url }}" alt="{% if lang == "he" %}חקר ימים ואגמים לישראל{% else %}Israel Oceanographic and Limnological Research{% endif %}" height="36">
+      <img class="p-icon" src="{{ '/assets/img/site/ncm-icon.png' | relative_url }}" alt="{% if lang == "he" %}חקר ימים ואגמים לישראל{% else %}Israel Oceanographic and Limnological Research{% endif %}" height="36">
     </a>
   </div>
 </header>
