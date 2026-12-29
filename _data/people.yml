@@ -53,6 +53,22 @@
   group: current
   photo: /assets/img/people/yehuda-nachshon.jpg
 
+- name: Keshet Feldman
+  name_he: "קשת פלדמן"
+  role_he: "סטודנטית בפרויקט מודרך"
+  role: Guided project student
+  group: current
+  photo: /assets/img/people/keshet-feldman.jpg
+  email: Feldman.keshet@gmail.com
+
+- name: Daniel Sela
+  name_he: "דניאל סלע"
+  role_he: "סטודנט בפרויקט מודרך"
+  role: Guided project student
+  group: current
+  photo: /assets/img/people/daniel-sela.jpg
+  email: danielse@post.bgu.ac.il
+
 - name: Amir Avneri
   name_he: "אמיר אבנרי"
   role_he: "עוזר מחקר"
